@@ -2,7 +2,7 @@
 * Broadcasts live chat messages to multiple clients from a single network connection
 * Provides author details (channelId, displayName, isChatModerator, isChatOwner, isChatSponser, profileImageUrl, isVerified) and SuperChat details
 * In-game configuration
-* Rude words block
+* Rude words block from chat
 
 # Installation
 Copy the YouTube Chat jar to one these folders depending on your OS:
@@ -18,4 +18,13 @@ Copy the YouTube Chat jar to one these folders depending on your OS:
 ![](https://github.com/SteveKunG/YouTubeChat/blob/master/download_json.png)
 5. Run Minecraft and Copy all text in downloaded JSON into Client Secret in YouTubeChat Config GUI.
 
-* Credentials are saved to .minecraft/config/.ytc-oauth-credentials.
+# Configuration
+![](https://i.imgur.com/vsXQ7r1.png)
+
+1. With YouTube Chat installed, open Minecraft with the forge profile.
+2. At the Minecraft main menu, select Mods.
+3. Select YouTube Chat, and click Config.
+
+* Client Secret: (Required) The client secret json downloaded from the Google API Console
+* Video ID: (Optional) A Video ID associated with the live broadcast to connect to. If blank, will attempt to connect to the signed in user's live broadcast (a Google sign-in dialog will appear when starting YouTube Chat).
+* Super Chat Only: (Optional) Receive super chats only.
