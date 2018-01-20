@@ -18,7 +18,7 @@ Copy the YouTube Chat jar to one these folders depending on your OS:
 ![](https://github.com/SteveKunG/YouTubeChat/blob/master/download_json.png)
 5. Run Minecraft and Copy all text in downloaded JSON into Client Secret in YouTubeChat Config GUI.
 
-# Configuration
+# Mod Configuration
 ![](https://i.imgur.com/vsXQ7r1.png)
 
 1. With YouTube Chat installed, open Minecraft with the forge profile.
@@ -40,9 +40,9 @@ YouTube Chat supports the following commands in Minecraft:
 
 `/ytc [start|stop|logout|echo_start|echo_stop|post]`
 
-* start <profile>: Starts the YouTube Chat service, connecting to the live chat of the signed in user. (Profile is optional, you can connected to different user account.)
+* start (profile): Starts the YouTube Chat service, connecting to the live chat of the signed in user. (Profile is optional, you can connected to different user account.)
 * stop: Stops the YouTube Chat service.
-* logout <profile>: Stops the YouTube Chat service and clears saved credentials. (Profile is optional, you can logged out current user account.)
+* logout (profile): Stops the YouTube Chat service and clears saved credentials. (Profile is optional, you can logged out current user account.)
 * echo_start: Starts echoing chat messages into Minecraft chat, for troubleshooting.
 * echo_stop: Stops echoing chat messages into Minecraft chat.
 * post: Post message into Live Stream Chat.
