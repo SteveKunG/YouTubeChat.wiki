@@ -1,0 +1,14 @@
+# Features
+* Broadcasts live chat messages to multiple clients from a single network connection
+* Provides author details (channelId, displayName, isChatModerator, isChatOwner, isChatSponser, profileImageUrl, isVerified) and SuperChat details
+* In-game configuration
+* Rude words block
+
+# Obtaining Credentials
+1. Create a project in the Google API Console
+2. Click Create credentials. Select OAuth client ID from the dropdown, followed by Other for the Application type.
+3. Open the API Library and ensure that your application is registered to use the YouTube Data API.
+4. Download the client ID JSON by clicking the following icon for your project: Download json
+5. Run Minecraft and Copy all text in downloaded JSON into Client Secret in YouTubeChat Config GUI.
+
+* Credentials are saved to .minecraft/config/.ytc-oauth-credentials.
