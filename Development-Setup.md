@@ -14,7 +14,7 @@ At the moment, I've downloaded all dependencies into `.dependencies` folder to p
 
 You need to change directory manually before setting up workspace or build the project.
 
-In build.gradle replaces `M:/Modding/YouTubeChat/1.12.2/.dependencies` to `your-workspace/.dependencies`
+In build.gradle replaces `M:/Modding/YouTubeChat/mcversion/.dependencies` to `your-workspace/.dependencies`
 
 # Eclipse Setup
 Run the following gradle task:
