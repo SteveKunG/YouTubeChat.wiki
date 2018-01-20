@@ -9,6 +9,7 @@
 2. Click Create credentials. Select OAuth client ID from the dropdown, followed by Other for the Application type.
 3. Open the API Library and ensure that your application is registered to use the YouTube Data API.
 4. Download the client ID JSON by clicking the following icon for your project: Download json
+![](https://github.com/SteveKunG/YouTubeChat/blob/master/download_json.png)
 5. Run Minecraft and Copy all text in downloaded JSON into Client Secret in YouTubeChat Config GUI.
 
 * Credentials are saved to .minecraft/config/.ytc-oauth-credentials.
