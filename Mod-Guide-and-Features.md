@@ -27,4 +27,10 @@ Copy the YouTube Chat jar to one these folders depending on your OS:
 
 * Client Secret: (Required) The client secret json downloaded from the Google API Console
 * Video ID: (Optional) A Video ID associated with the live broadcast to connect to. If blank, will attempt to connect to the signed in user's live broadcast (a Google sign-in dialog will appear when starting YouTube Chat).
-* Super Chat Only: (Optional) Receive super chats only.
+* Channel Owner Icon (Unicode): (Optional) This will show unicode icon in front of the Owner Username.
+* Moderator Icon (Unicode): (Optional) This will show unicode icon in front of the Moderator Username on your channel.
+* Rude Word List: (Optional) Put rude words, system will automatically checking from chat, see Rude Word Action at below.
+* Show Super Chat Only: (Optional) Receive super chats only.
+* Display YouTube Chat on Right Side: (Optional) This will move chat that received from YouTube to the right side of the screen.
+* Automatic Receive Chat: (Optional) When you started run /ytc start command, this will automatically receive chat from Livestream. Instead of run /ytc echo_start command.
+* Remove Minecraft Color Code from Chat: (Optional) This will remove Minecraft Color Code (Section sign: §) from Livestream Chat to prevent color spamming.
