@@ -4,10 +4,16 @@
 * In-game configuration
 * Rude words block
 
+# Installation
+Copy the YouTube Chat jar to one these folders depending on your OS:
+* Windows: %APPDATA%/Minecraft/mods
+* OSX: ~/Library/Application\ Support/minecraft/mods/
+* Linux: ~/.minecraft/mods
+
 # Obtaining Credentials
-1. Create a project in the Google API Console
+1. Create a project in the [Google API Console](https://console.developers.google.com)
 2. Click Create credentials. Select OAuth client ID from the dropdown, followed by Other for the Application type.
-3. Open the API Library and ensure that your application is registered to use the YouTube Data API.
+3. Open the [API Library](https://console.developers.google.com/projectselector/apis/library?supportedpurview=project) and ensure that your application is registered to use the YouTube Data API.
 4. Download the client ID JSON by clicking the following icon for your project: Download json
 ![](https://github.com/SteveKunG/YouTubeChat/blob/master/download_json.png)
 5. Run Minecraft and Copy all text in downloaded JSON into Client Secret in YouTubeChat Config GUI.
