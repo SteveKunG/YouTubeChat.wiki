@@ -34,3 +34,15 @@ Copy the YouTube Chat jar to one these folders depending on your OS:
 * Display YouTube Chat on Right Side: (Optional) This will move chat that received from YouTube to the right side of the screen.
 * Automatic Receive Chat: (Optional) When you started run /ytc start command, this will automatically receive chat from Livestream. Instead of run /ytc echo_start command.
 * Remove Minecraft Color Code from Chat: (Optional) This will remove Minecraft Color Code (Section sign: §) from Livestream Chat to prevent color spamming.
+
+# Command Usage
+YouTube Chat supports the following commands in Minecraft:
+
+`/ytc [start|stop|logout|echo_start|echo_stop|post]`
+
+* start <profile>: Starts the YouTube Chat service, connecting to the live chat of the signed in user. (Profile is optional, you can connected to different user account.)
+* stop: Stops the YouTube Chat service.
+* logout <profile>: Stops the YouTube Chat service and clears saved credentials. (Profile is optional, you can logged out current user account.)
+* echo_start: Starts echoing chat messages into Minecraft chat, for troubleshooting.
+* echo_stop: Stops echoing chat messages into Minecraft chat.
+* post: Post message into Live Stream Chat.
